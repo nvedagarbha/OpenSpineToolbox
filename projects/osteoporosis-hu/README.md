@@ -15,6 +15,9 @@ as a second, clinically standard measurement region.
 
 ## Your code goes here
 Add your code to this folder, then fill in:
-- **What it does:**
-- **How to run** (dependencies + command):
-- **Author / team:**
+- **What it does: 1. Erode the segmentation mask by ~3 mm to exclude cortex/endplates.
+  2. Restrict to the central 50% axial slab of the vertebral body.
+  3. Compute mean/SD HU in that ROI. L1 mean HU is classified using Pickhardt thresholds:
+  >160 normal, 110-160 osteopenia, <110 osteoporosis.**
+- **How to Run: python hu_analysis.py** 
+- **Mia Sooch, Alexandra Thomas, Namrata Vedagarbha, Ashley Schehr, Gregory Schwing**
